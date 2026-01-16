@@ -6,12 +6,17 @@ import pandas
 # because we are no longer in a notebook
 import matplotlib.pyplot as plt
 
+if len(sys.argv) == 1: # there is always at least 1 argument (the script itself)
+    print("Not enough arguments have been provided") # print some messages to help debug
+    print("Usage: python gdp_plots < FILENAMES >")
+    print("Options:")
+    print("-a : plot all gdp datasets in the data directory.")
+
 # check for -a flag in arguments
 if "-a" in sys.argv:
     filenames = glob.glob("data/*gdp*.csv")
 else:
     filenames = sys.argv[1:]
-
 
 for filename in filenames:
     # read data into a pandas dataframe and transpose
