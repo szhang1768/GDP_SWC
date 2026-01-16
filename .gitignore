@@ -2,3 +2,5 @@
 .ipynb_checkpoints/
 data/
 *.ipynb
+*.png
+figs/
