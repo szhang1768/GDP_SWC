@@ -18,6 +18,11 @@ if "-a" in sys.argv:
 else:
     filenames = sys.argv[1:]
 
+if filenames == []:
+    # file list is empty (no files found)
+    print("No files found in this folder")
+    print("Make sure the data is located in the data folder")
+
 for filename in filenames:
     # read data into a pandas dataframe and transpose
     data = pandas.read_csv(filename, index_col = 'country').T
