@@ -58,5 +58,6 @@ def main():
     create_plots(files)
     return
 
-# call main
-main()
+if __name__ == '__main__': # if we are running from the cmd line
+    # call main
+    main()
