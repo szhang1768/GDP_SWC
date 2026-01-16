@@ -1,1 +1,7 @@
+.DS_Store
+.ipynb_checkpoints/
+data/
+*.ipynb
+*.png
+figs/
 __pycache__/ 
